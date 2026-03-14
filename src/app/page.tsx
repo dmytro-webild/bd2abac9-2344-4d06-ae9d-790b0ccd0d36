@@ -124,6 +124,7 @@ export default function LandingPage() {
           containerClassName="py-20 lg:py-28"
           titleClassName="text-4xl lg:text-5xl font-serif mb-4"
           descriptionClassName="text-lg text-foreground/80 mb-12"
+          gridClassName="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-6"
         />
       </div>
 
